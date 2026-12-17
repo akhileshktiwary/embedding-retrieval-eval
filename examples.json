@@ -1,0 +1,17 @@
+[
+  {
+    "query": "private VM access to Google APIs",
+    "relevant_ids": ["private-google-access"],
+    "ranked_ids": ["private-google-access", "cloud-nat", "gke-node-pool"]
+  },
+  {
+    "query": "outbound internet from private subnet",
+    "relevant_ids": ["cloud-nat"],
+    "ranked_ids": ["cloud-nat", "private-google-access", "gke-node-pool"]
+  },
+  {
+    "query": "what shares settings in GKE",
+    "relevant_ids": ["gke-node-pool"],
+    "ranked_ids": ["private-google-access", "gke-node-pool", "cloud-nat"]
+  }
+]
